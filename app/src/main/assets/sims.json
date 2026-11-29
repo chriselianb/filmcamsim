@@ -1,0 +1,123 @@
+[
+  {
+    "id": "provia", "name": "Provia", "camera": "Fujifilm X-T", "tag": "STD",
+    "saturation": 1.08, "shadowContrast": 1.12, "highlightContrast": 1.05,
+    "bandSat": [1.05, 1.0, 1.0, 1.0, 1.05, 1.0],
+    "knee": 0.82, "grain": 0.0, "vignette": 0.0
+  },
+  {
+    "id": "velvia", "name": "Velvia", "camera": "Fujifilm X-T", "tag": "VIVID",
+    "saturation": 1.3, "shadowContrast": 1.32, "highlightContrast": 1.15,
+    "bandSat": [1.1, 1.05, 1.15, 1.1, 1.2, 1.15],
+    "bandHue": [-4, -3, 4, 0, -4, 0],
+    "wb": [1.0, 0.99, 1.02],
+    "knee": 0.8, "vignette": 0.12
+  },
+  {
+    "id": "astia", "name": "Astia", "camera": "Fujifilm X-T", "tag": "SOFT",
+    "saturation": 1.08, "shadowContrast": 0.97, "highlightContrast": 0.92,
+    "bandSat": [0.92, 0.95, 1.12, 1.1, 1.15, 1.0],
+    "bandHue": [3, 0, 0, 0, 0, 0],
+    "wb": [1.02, 1.0, 0.99],
+    "knee": 0.75
+  },
+  {
+    "id": "classic_chrome", "name": "Classic Chrome", "camera": "Fujifilm X100", "tag": "CC",
+    "saturation": 0.72, "shadowContrast": 1.3, "highlightContrast": 0.95,
+    "bandSat": [0.88, 0.9, 0.8, 0.85, 0.72, 0.85],
+    "bandHue": [-3, -8, -10, 0, -14, 0],
+    "wb": [1.01, 1.0, 0.97],
+    "shadowTint": [-0.005, 0.004, 0.014], "highlightTint": [0.012, 0.008, -0.01],
+    "knee": 0.76, "grain": 0.25, "vignette": 0.1
+  },
+  {
+    "id": "classic_neg", "name": "Classic Neg", "camera": "Fujifilm X-Pro3", "tag": "NC",
+    "saturation": 0.88, "shadowContrast": 1.38, "highlightContrast": 1.12,
+    "gamma": [1.0, 0.98, 1.03],
+    "bandSat": [1.05, 0.9, 0.85, 1.0, 0.95, 1.0],
+    "bandHue": [-6, -6, 18, 0, -6, -8],
+    "wb": [1.0, 1.0, 1.0],
+    "shadowTint": [-0.02, 0.008, 0.02], "highlightTint": [0.025, 0.012, -0.022],
+    "black": 0.02,
+    "knee": 0.72, "grain": 0.35, "vignette": 0.12
+  },
+  {
+    "id": "nostalgic_neg", "name": "Nostalgic Neg", "camera": "Fujifilm GFX100S", "tag": "NN",
+    "saturation": 0.95, "shadowContrast": 1.06, "highlightContrast": 0.9,
+    "bandSat": [1.05, 1.08, 0.88, 0.9, 0.92, 1.0],
+    "bandHue": [4, -4, -6, 0, 0, 0],
+    "wb": [1.05, 1.0, 0.92],
+    "shadowTint": [0.008, -0.002, 0.012], "highlightTint": [0.035, 0.015, -0.03],
+    "black": 0.015,
+    "knee": 0.7, "grain": 0.2, "vignette": 0.1
+  },
+  {
+    "id": "eterna", "name": "Eterna", "camera": "Fujifilm X-H2S", "tag": "ET",
+    "saturation": 0.68, "shadowContrast": 0.88, "highlightContrast": 0.85,
+    "bandSat": [0.9, 0.85, 0.85, 1.0, 0.9, 0.9],
+    "bandHue": [0, -4, 10, 0, -6, 0],
+    "shadowTint": [-0.012, 0.01, 0.018], "highlightTint": [0.01, 0.006, -0.004],
+    "black": 0.03, "white": 0.97,
+    "knee": 0.65, "grain": 0.1, "vignette": 0.08
+  },
+  {
+    "id": "acros", "name": "Acros", "camera": "Fujifilm X-T", "tag": "ACR",
+    "mono": true, "monoWeights": [0.42, 0.46, 0.12],
+    "shadowContrast": 1.32, "highlightContrast": 1.12,
+    "knee": 0.8, "grain": 0.45, "vignette": 0.15
+  },
+  {
+    "id": "monochrom", "name": "Monochrom", "camera": "Leica M Monochrom", "tag": "M",
+    "mono": true, "monoWeights": [0.3, 0.59, 0.11],
+    "shadowContrast": 1.12, "highlightContrast": 0.95,
+    "shadowTint": [0.004, 0.0, -0.004], "highlightTint": [0.012, 0.006, -0.006],
+    "knee": 0.72, "grain": 0.15, "vignette": 0.12
+  },
+  {
+    "id": "m9_ccd", "name": "M9 CCD", "camera": "Leica M9", "tag": "M9",
+    "saturation": 1.12, "shadowContrast": 1.25, "highlightContrast": 1.08,
+    "matrix": [1.08, -0.06, -0.02,  -0.04, 1.06, -0.02,  -0.02, -0.08, 1.10],
+    "bandSat": [1.2, 1.05, 0.95, 0.95, 1.1, 1.05],
+    "bandHue": [-5, -5, 6, 0, 4, -4],
+    "wb": [1.03, 1.0, 0.98],
+    "knee": 0.9, "grain": 0.1, "vignette": 0.22
+  },
+  {
+    "id": "gr_positive", "name": "Positive Film", "camera": "Ricoh GR", "tag": "GR",
+    "saturation": 1.15, "shadowContrast": 1.3, "highlightContrast": 1.05,
+    "gamma": [0.98, 1.0, 1.03],
+    "bandSat": [1.15, 1.05, 0.95, 1.0, 1.05, 1.1],
+    "bandHue": [-4, -6, -4, 0, -4, -6],
+    "wb": [1.04, 1.0, 0.95],
+    "shadowTint": [0.004, -0.004, 0.01], "highlightTint": [0.02, 0.008, -0.012],
+    "knee": 0.78, "grain": 0.15, "vignette": 0.18
+  },
+  {
+    "id": "kodak_ccd", "name": "Kodak CCD", "camera": "Kodak EasyShare", "tag": "KDK",
+    "saturation": 1.22, "shadowContrast": 1.15, "highlightContrast": 1.1,
+    "gamma": [0.97, 0.99, 1.04],
+    "bandSat": [1.15, 1.2, 1.0, 0.9, 0.95, 1.0],
+    "bandHue": [2, -5, -6, 0, 0, 0],
+    "wb": [1.06, 1.01, 0.9],
+    "highlightTint": [0.015, 0.008, -0.015],
+    "knee": 0.95, "grain": 0.12, "vignette": 0.1, "dateStamp": true
+  },
+  {
+    "id": "y2k_digicam", "name": "Y2K Digicam", "camera": "Sony Cyber-shot CCD", "tag": "Y2K",
+    "exposure": 0.15, "saturation": 1.25, "shadowContrast": 1.18, "highlightContrast": 1.25,
+    "bandSat": [1.1, 1.0, 1.05, 1.15, 1.2, 1.05],
+    "bandHue": [0, 0, 6, 0, -4, 0],
+    "wb": [0.96, 1.0, 1.07],
+    "shadowTint": [-0.004, 0.0, 0.012],
+    "knee": 1.0, "grain": 0.2, "vignette": 0.05, "dateStamp": true
+  },
+  {
+    "id": "ixus_flash", "name": "IXUS Party", "camera": "Canon IXUS / PowerShot", "tag": "IXS",
+    "exposure": 0.1, "saturation": 1.15, "shadowContrast": 1.35, "highlightContrast": 1.15,
+    "bandSat": [1.12, 1.08, 1.0, 1.0, 1.0, 1.1],
+    "bandHue": [3, 0, 0, 0, 0, 4],
+    "wb": [1.02, 1.0, 1.0],
+    "black": 0.0,
+    "knee": 0.97, "grain": 0.25, "vignette": 0.2, "dateStamp": true
+  }
+]
